@@ -173,7 +173,7 @@ footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:28px;padding-b
 footer h4{color:#fff;font-size:16px;margin-bottom:10px}
 footer a{text-decoration:none}footer a:hover{color:var(--cyan)}
 footer ul{list-style:none;display:grid;gap:6px}
-.copy{border-top:1px solid rgba(255,255,255,.08);text-align:center;padding:16px;font-size:13.5px}
+.legal{border-top:1px solid rgba(255,255,255,.08);text-align:center;padding:16px;font-size:13.5px}
 
 /* mobile bar */
 .mbar{position:fixed;inset-inline:0;bottom:0;z-index:60;display:grid;grid-template-columns:1.6fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.08)}
@@ -258,7 +258,7 @@ footer ul{list-style:none;display:grid;gap:6px}
 <section class="band" id="work">
  <div class="wrap">
   <div class="reels-head">
-   <div><h2>ככה זה נראה בעבודה</h2><p class="lead">סרטונים אמיתיים מהשטח. רואים את המים שיוצאים מהספה ואת התוצאה.</p></div>
+   <div><h2>ככה זה נראה בעבודה</h2><p class="lead">סרטונים אמיתיים מהשטח, מהלכלוך ועד התוצאה.</p></div>
    <div class="arrows"><button type="button" data-dir="1" aria-label="הסרטון הקודם"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button><button type="button" data-dir="-1" aria-label="הסרטון הבא"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button></div>
   </div>
   <div class="reels" id="reels"></div>
@@ -351,7 +351,7 @@ footer ul{list-style:none;display:grid;gap:6px}
   <div><h4>יצירת קשר</h4><ul><li><a href="tel:+972545414123">רמי: 054-541-4123</a></li><li><a href="tel:+972505854868">אביה: 050-585-4868</a></li><li>א׳–ו׳ 08:30–19:00</li></ul></div>
   <div><h4>עקבו אחרינו</h4><ul><li><a href="https://www.instagram.com/okianus_sofot/" target="_blank" rel="noopener">אינסטגרם @okianus_sofot</a></li><li><a href="#area">אזורי שירות</a></li><li><a href="#faq">שאלות נפוצות</a></li></ul></div>
  </div>
- <div class="copy">© 2026 אוקיינוס · ניקוי ספות וריפודים</div>
+ <div class="legal">© 2026 אוקיינוס · ניקוי ספות וריפודים</div>
 </footer>
 
 <div class="mbar">
@@ -366,12 +366,12 @@ const WA_TEXT=encodeURIComponent('היי, אשמח להצעת מחיר לניק�
 const waUrl=n=>'https://wa.me/'+n+'?text='+WA_TEXT;
 
 const reels=[
- ['dirty-water','זה מה שיוצא מהספה','מים אחרי שאיבה מכיסאות וספה'],
- ['sofa-grey','שאיבת עומק','ספה אפורה, רואים את הפס הנקי'],
- ['chair-stain','כיסא עם כתם','ניקוי כיסא בד'],
+ ['dirty-water','כיסאות וספה','רואים את המים שיוצאים מהבד'],
+ ['sofa-grey','ספה אפורה','שאיבת עומק, רואים את הפס הנקי'],
+ ['chair-stain','כיסא עם כתם','מהכתם ועד התוצאה'],
  ['sofa-black','ספה שחורה','לפני ואחרי באותו סרטון'],
- ['sofa-stains','כתמים על ספה','ניקוי כתמים בספה'],
- ['car-seats','מושבי רכב','לפני ואחרי במושבים']
+ ['sofa-stains','ספה עם כתמים','כתמים וסימני מים'],
+ ['car-seats','מושבי רכב','שאיבת עומק במושבים']
 ];
 document.getElementById('reels').innerHTML=reels.map(([f,t,d])=>`<figure class="reel"><div class="v"><video muted loop playsinline preload="none" poster="clips/${f}.jpg" aria-label="${t}"><source src="clips/${f}.mp4" type="video/mp4"></video></div><figcaption>${t}<span>${d}</span></figcaption></figure>`).join('');
 
